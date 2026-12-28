@@ -3019,12 +3019,12 @@
       "labels": [
         "bounty"
       ],
-      "comments": 17,
-      "updated_at": "2026-12-25T19:15:14Z",
+      "comments": 18,
+      "updated_at": "2026-12-28T16:41:43Z",
       "last_comment": {
-        "author": "BobAshfordWorks",
-        "created_at": "2026-12-25T19:15:14Z",
-        "url": "https://github.com/Solizardking/crust-svm/issues/3#issuecomment-8074342221"
+        "author": "franklin52448-max",
+        "created_at": "2026-12-28T16:41:43Z",
+        "url": "https://github.com/Solizardking/crust-svm/issues/3#issuecomment-8157247521"
       },
       "linked_prs": [
         {
@@ -3054,6 +3054,13 @@
           "state": "open",
           "url": "https://github.com/Solizardking/crust-svm/pull/22",
           "author": "arogee88"
+        },
+        {
+          "number": 26,
+          "title": "SVM-EVIDENCE-01: local evidence review of the #24 inventory and the #8 proof assumptions",
+          "state": "open",
+          "url": "https://github.com/Solizardking/crust-svm/pull/26",
+          "author": "chenyiheng162-byte"
         }
       ]
     },
@@ -3140,12 +3147,12 @@
       "labels": [
         "bounty"
       ],
-      "comments": 18,
-      "updated_at": "2026-12-27T03:09:32Z",
+      "comments": 19,
+      "updated_at": "2026-12-28T16:40:44Z",
       "last_comment": {
-        "author": "zxc583700871",
-        "created_at": "2026-12-27T03:09:32Z",
-        "url": "https://github.com/Solizardking/crust-svm/issues/6#issuecomment-8110519584"
+        "author": "franklin52448-max",
+        "created_at": "2026-12-28T16:40:44Z",
+        "url": "https://github.com/Solizardking/crust-svm/issues/6#issuecomment-8157220629"
       },
       "linked_prs": [
         {
@@ -3185,12 +3192,12 @@
       "labels": [
         "bounty"
       ],
-      "comments": 8,
-      "updated_at": "2026-12-24T20:16:49Z",
+      "comments": 9,
+      "updated_at": "2026-12-28T16:40:07Z",
       "last_comment": {
-        "author": "Solizardking",
-        "created_at": "2026-12-24T20:16:49Z",
-        "url": "https://github.com/Solizardking/crust-svm/issues/7#issuecomment-8045163810"
+        "author": "franklin52448-max",
+        "created_at": "2026-12-28T16:40:07Z",
+        "url": "https://github.com/Solizardking/crust-svm/issues/7#issuecomment-8157203047"
       },
       "linked_prs": [
         {

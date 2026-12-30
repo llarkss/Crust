@@ -3049,13 +3049,6 @@
           "author": "1032311094"
         },
         {
-          "number": 22,
-          "title": "Cross-platform reproduction & leanchecker audit (0.25 SOL)",
-          "state": "open",
-          "url": "https://github.com/Solizardking/crust-svm/pull/22",
-          "author": "arogee88"
-        },
-        {
           "number": 26,
           "title": "SVM-EVIDENCE-01: local evidence review of the #24 inventory and the #8 proof assumptions",
           "state": "open",
@@ -3130,13 +3123,6 @@
           "state": "merged",
           "url": "https://github.com/Solizardking/crust-svm/pull/17",
           "author": "TANGJIE-0212"
-        },
-        {
-          "number": 21,
-          "title": "New real-world .crust program with proved ensures & LiteSVM replay (0.25",
-          "state": "open",
-          "url": "https://github.com/Solizardking/crust-svm/pull/21",
-          "author": "arogee88"
         }
       ]
     },
@@ -3175,13 +3161,6 @@
           "state": "open",
           "url": "https://github.com/Solizardking/crust-svm/pull/18",
           "author": "zxc583700871"
-        },
-        {
-          "number": 20,
-          "title": "Adversarial fuzzing, ELF/spec mutation suite & CU/size benchmark (0.25 S",
-          "state": "open",
-          "url": "https://github.com/Solizardking/crust-svm/pull/20",
-          "author": "arogee88"
         }
       ]
     },
@@ -3199,15 +3178,7 @@
         "created_at": "2026-12-29T19:48:09Z",
         "url": "https://github.com/Solizardking/crust-svm/issues/7#issuecomment-8197818086"
       },
-      "linked_prs": [
-        {
-          "number": 19,
-          "title": "Close one core PR #2 limit (optimizer speedup, u128, or duplicate accoun",
-          "state": "open",
-          "url": "https://github.com/Solizardking/crust-svm/pull/19",
-          "author": "arogee88"
-        }
-      ]
+      "linked_prs": []
     }
   },
   "slots": [

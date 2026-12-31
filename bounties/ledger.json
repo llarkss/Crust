@@ -3171,14 +3171,22 @@
       "labels": [
         "bounty"
       ],
-      "comments": 12,
-      "updated_at": "2026-12-31T15:59:04Z",
+      "comments": 13,
+      "updated_at": "2026-12-31T19:22:13Z",
       "last_comment": {
-        "author": "Solizardking",
-        "created_at": "2026-12-31T15:59:04Z",
-        "url": "https://github.com/Solizardking/crust-svm/issues/7#issuecomment-8258906369"
+        "author": "armigv",
+        "created_at": "2026-12-31T19:22:13Z",
+        "url": "https://github.com/Solizardking/crust-svm/issues/7#issuecomment-8263384043"
       },
-      "linked_prs": []
+      "linked_prs": [
+        {
+          "number": 30,
+          "title": "perf(optimizer): speed up post-optimization certificate validation by >75% (crust-svm-5)",
+          "state": "open",
+          "url": "https://github.com/Solizardking/crust-svm/pull/30",
+          "author": "armigv"
+        }
+      ]
     }
   },
   "slots": [
